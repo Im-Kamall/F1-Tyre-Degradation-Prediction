@@ -1,0 +1,10 @@
+check,status,details
+Calibration dataset not empty,PASS,1491
+Prediction dataset not empty,PASS,2810
+Exactly seven calibration laps per usable stint,PASS,Stints checked: 213
+All calibration laps event-free,PASS,Event-exposed calibration laps: 0
+Target equals lap duration minus baseline,PASS,Maximum difference: 7.105427357601002e-15
+Event-exposed prediction laps retained,PASS,Event-exposed predictions: 74
+No missing required prediction fields,PASS,Missing values: 0
+Approved feature list excludes forbidden predictors,PASS,"['tyre_age', 'tyre_age_squared', 'lap_number', 'stint_lap_number', 'compound']"
+No duplicate driver-stint-lap prediction records,PASS,0

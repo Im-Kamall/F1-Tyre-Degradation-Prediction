@@ -1,0 +1,37 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Raw and processed data: keep only the dashboard dataset
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/2024_multi_race_timestamp_calibration.csv
+
+# FastF1 cache
+data/fastf1_cache/
+
+# Saved model files
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Reports: exclude intermediate CSVs, retain dashboard requirements
+reports/*.csv
+!reports/timestamp_loro_model_summary.csv
+!reports/timestamp_loro_fold_metrics.csv
+!reports/timestamp_loro_event_metrics.csv
+!reports/timestamp_loro_predictions.csv
+!reports/timestamp_calibration_summary.csv
+!reports/final_dataset_validation.csv
+!reports/all_race_baseline_drift.csv
+!reports/event_timestamp_overlap_audit.csv
+
+# Generated figures
+reports/figures/*
+!reports/figures/.gitkeep
