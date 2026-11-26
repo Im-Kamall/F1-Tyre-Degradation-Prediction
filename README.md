@@ -2,6 +2,8 @@
 
 A Formula 1 data science and machine learning project exploring tyre stint performance and lap-time changes using 2024 race data. The project combines FastF1 data collection, data cleaning, calibration-based feature engineering, model evaluation, and an interactive Streamlit dashboard.
 
+**Live Dashboard:** https://f1-tyre-degradation-prediction.streamlit.app/
+
 ## Project Overview
 
 The project investigates how lap times change during tyre stints and whether machine learning models can estimate lap-time deviations from a stint-specific baseline.
@@ -178,3 +180,4 @@ python -m streamlit run dashboard\app.py
 
 - GitHub: [Im-Kamall](https://github.com/Im-Kamall)
 - LinkedIn: [Kamal Solanki](https://www.linkedin.com/in/kamalsolanki-dev)
+
